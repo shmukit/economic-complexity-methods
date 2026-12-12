@@ -1,0 +1,91 @@
+{
+  "rca_cutoff": 1,
+  "rca": {
+    "Alpha": {
+      "rice": 3.3333333333333335,
+      "garments": 1.1111111111111112,
+      "electronics": 0.0,
+      "oil": 0.0,
+      "machines": 0.0
+    },
+    "Beta": {
+      "rice": 0.0,
+      "garments": 0.0,
+      "electronics": 0.0,
+      "oil": 3.846153846153846,
+      "machines": 0.0
+    },
+    "Gamma": {
+      "rice": 0.0,
+      "garments": 0.0,
+      "electronics": 2.5,
+      "oil": 0.0,
+      "machines": 4.166666666666667
+    },
+    "Delta": {
+      "rice": 0.4166666666666667,
+      "garments": 2.2222222222222223,
+      "electronics": 2.0,
+      "oil": 0.0,
+      "machines": 0.8333333333333334
+    },
+    "Epsilon": {
+      "rice": 1.25,
+      "garments": 1.6666666666666667,
+      "electronics": 0.5,
+      "oil": 1.1538461538461537,
+      "machines": 0.0
+    }
+  },
+  "matrix_m": {
+    "Alpha": {
+      "rice": 1,
+      "garments": 1,
+      "electronics": 0,
+      "oil": 0,
+      "machines": 0
+    },
+    "Beta": {
+      "rice": 0,
+      "garments": 0,
+      "electronics": 0,
+      "oil": 1,
+      "machines": 0
+    },
+    "Gamma": {
+      "rice": 0,
+      "garments": 0,
+      "electronics": 1,
+      "oil": 0,
+      "machines": 1
+    },
+    "Delta": {
+      "rice": 0,
+      "garments": 1,
+      "electronics": 1,
+      "oil": 0,
+      "machines": 0
+    },
+    "Epsilon": {
+      "rice": 1,
+      "garments": 1,
+      "electronics": 0,
+      "oil": 1,
+      "machines": 0
+    }
+  },
+  "diversity": {
+    "Alpha": 2,
+    "Beta": 1,
+    "Gamma": 2,
+    "Delta": 2,
+    "Epsilon": 3
+  },
+  "ubiquity": {
+    "rice": 2,
+    "garments": 3,
+    "electronics": 2,
+    "oil": 2,
+    "machines": 1
+  }
+}

@@ -1,0 +1,3 @@
+demo_exports_hs4_2024.csv: 20904 rows, 18 countries, 2024, HS4, USD.
+Source: frozen Moncho export_trade_value_usd extract. Not Atlas world.
+Countries: Australia, Bangladesh, Canada, China, India, Indonesia, Japan, Malaysia, Pakistan, Philippines, Qatar, Saudi Arabia, Singapore, Sri Lanka, Thailand, United Arab Emirates, United States, Vietnam

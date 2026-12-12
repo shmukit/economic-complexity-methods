@@ -1,0 +1,31 @@
+{
+  "note": "Fitness matches the economic story on this toy. Eigenvalues can flip sign.",
+  "fitness_country": {
+    "Alpha": 0.28493363,
+    "Beta": 0.04154024,
+    "Delta": 0.63029766,
+    "Epsilon": 0.32647388,
+    "Gamma": 3.71675459
+  },
+  "fitness_product": {
+    "electronics": 0.59188473,
+    "garments": 0.13691108,
+    "machines": 4.05703146,
+    "oil": 0.04355275,
+    "rice": 0.17061998
+  },
+  "eci_eigenvalues": {
+    "Alpha": -0.77131864,
+    "Beta": 0.41701926,
+    "Delta": 1.55309059,
+    "Epsilon": -0.37520601,
+    "Gamma": -0.8235852
+  },
+  "pci_eigenvalues": {
+    "electronics": 1.07686191,
+    "garments": 0.61963603,
+    "machines": -1.29340878,
+    "oil": 0.39102309,
+    "rice": -0.79411226
+  }
+}

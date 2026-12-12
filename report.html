@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>When the eigenvector lies</title>
+<style>
+  body { max-width: 720px; margin: 32px auto; font-family: Georgia, serif; line-height: 1.45; color: #171717; padding: 0 20px 48px; }
+  h1 { font-size: 28px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  p, li { font-size: 16px; }
+  .meta { color: #525252; font-size: 14px; }
+</style>
+</head>
+<body>
+<p class="meta">Shazzad Hossain Mukit · 12 December 2026 · teaching replication, not Atlas ECI</p>
+<h1>When the eigenvector lies</h1>
+<h2>Question</h2>
+<p>Can a small country-product export table recover revealed comparative advantage, fitness, and product-space density, and when does the eigenvalue ranking lie?</p>
+<h2>Data</h2>
+<p>Two files. <code>data/raw/toy_exports.csv</code> is invented (five countries, five products). <code>data/raw/demo_exports_hs4_2024.csv</code> is a frozen 18-country, 2024, HS4 extract from Moncho (<code>export_trade_value_usd</code>, 20,904 rows). The demo is a convenience sample. It is not world trade. Germany and Korea are mostly absent. Values are already US dollars.</p>
+<p>RCA is present when Balassa's ratio is at least 1. The live Atlas from 2026 also uses a smooth 0-to-1 transform. This note keeps the cutoff so zeros stay visible.</p>
+<h2>Why fitness, then eigenvalues</h2>
+<p>Diversity counts products. It treats ten garments as equal to ten machines. Fitness down-weights products that low-fitness countries also make (Tacchella et al. 2012). Hidalgo and Hausmann (2009) take the second eigenvector of a normalized country-product operator (ECI/PCI). The Atlas orients the sign so rare, connected capabilities sit high. On a small or truncated sample that sign, and even the rank, can point at the wrong pole. So this repo computes both and withholds the eigenvalue rank when it contradicts the economic story.</p>
+<h2>Toy</h2>
+<p>R (<code>economiccomplexity</code>) and Python (numpy) agree on the M matrix. Fitness puts Gamma (machines and electronics) high and Beta (oil only) low. Eigenvalues on the 5-by-5 can flip. That disagreement is the finding. Alpha's density on machines is 0: there is no nearby path from rice and garments into machines on this graph (Hidalgo et al., Science 2007).</p>
+<h2>Demo extract</h2>
+<p>Bangladesh's 2024 goods exports in the file are about $58.8 billion, 86.6% clothing. In-sample diversity is 87 products with RCA; China 682. Fitness: China 8.97, United States 2.29, Japan 1.68, Bangladesh 0.022. Eigenvalue ECI ranks Bangladesh first. <code>src/05_robustness.R</code> flags that and refuses the rank. The nearest absent HS4 headings in this sample include cinnamon and bananas, densities about 0.13 to 0.17. That is what a garment-heavy basket looks like on a thin proximity matrix. It is not an industrial-policy list.</p>
+<h2>What is not identified</h2>
+<p>Entry-on-density with country and product fixed effects is the right syntax for “do nearby products enter.” <code>src/06_simulate_entry.R</code> runs that syntax on fake data. The coefficient is tautological. This repo does not estimate Bangladesh growth, does not run a Bartik instrument, and does not split gross exports into domestic versus foreign value added.</p>
+<h2>How to rerun</h2>
+<p>See <code>README.md</code>. Expected assertion: toy M matrices match across R and Python.</p>
+</body>
+</html>

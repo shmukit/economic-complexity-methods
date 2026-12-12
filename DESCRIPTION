@@ -1,0 +1,9 @@
+Package: economiccomplexitymethods
+Title: Teaching replication of RCA, fitness, and proximity
+Version: 0.1.0
+Authors@R: person("Shazzad Hossain", "Mukit", email = "mukitshazzadhossain@gmail.com", role = c("aut", "cre"))
+Description: Not a CRAN package. Pins the R libraries used by src/*.R.
+License: MIT
+Depends: R (>= 4.3)
+Imports: economiccomplexity (>= 2.0), fixest (>= 0.12), jsonlite, ggplot2
+Encoding: UTF-8

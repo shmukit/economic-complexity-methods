@@ -1,0 +1,14 @@
+country,product,value
+Alpha,rice,80
+Alpha,garments,20
+Beta,oil,100
+Gamma,electronics,50
+Gamma,machines,50
+Delta,rice,10
+Delta,garments,40
+Delta,electronics,40
+Delta,machines,10
+Epsilon,rice,30
+Epsilon,garments,30
+Epsilon,electronics,10
+Epsilon,oil,30

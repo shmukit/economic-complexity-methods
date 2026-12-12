@@ -1,0 +1,6 @@
+{
+  "note": "Simulated data. Coefficient is not a research finding. Stata equivalent not run: reghdfe enter density, absorb(country product) vce(cluster country)",
+  "n_rows": 600,
+  "estimator": "feols (linear probability, country and product FE)",
+  "density_coef": 1.24237781
+}

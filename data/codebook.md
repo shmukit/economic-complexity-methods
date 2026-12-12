@@ -1,0 +1,39 @@
+# Codebook
+
+## `data/raw/toy_exports.csv`
+
+Invented. Not a real trade file.
+
+| column | meaning |
+|--------|---------|
+| country | Place name (Alpha, Beta, Gamma, Delta, Epsilon) |
+| product | Activity name (rice, garments, electronics, oil, machines) |
+| value | Export value in arbitrary units |
+
+## `data/raw/demo_exports_hs4_2024.csv`
+
+Teaching extract. 18 countries, year 2024, HS 4-digit goods exports.
+
+| column | meaning |
+|--------|---------|
+| country | Exporter name as stored in Moncho |
+| hs4 | HS4 code as stored (OEC composite IDs; last four digits are the heading) |
+| hs4_name | Product title |
+| hs2 | Chapter id as stored (last two digits are the chapter) |
+| hs2_name | Chapter title |
+| value | Export value, US dollars |
+
+Not world trade. Not Atlas ECI. Do not mix with HS6 rows of the same flow.
+
+## Derived
+
+| object | rule |
+|--------|------|
+| RCA | (country share of product p) / (sample share of product p) |
+| M | 1 if RCA >= 1, else 0 |
+| diversity | row sum of M |
+| ubiquity | column sum of M |
+| fitness | `economiccomplexity::complexity_measures(..., method = "fitness")` |
+| eigenvalue ECI/PCI | same, `method = "eigenvalues"`; sign can flip |
+| proximity | Hidalgo 2007 minimum of the two conditional co-export probabilities |
+| density | average proximity of a missing product to the country’s current M row |

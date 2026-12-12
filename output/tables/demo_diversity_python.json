@@ -1,0 +1,24 @@
+{
+  "rca_cutoff": 1,
+  "n_countries": 18,
+  "diversity": {
+    "Australia": 165,
+    "Bangladesh": 87,
+    "Canada": 318,
+    "China": 682,
+    "India": 469,
+    "Indonesia": 259,
+    "Japan": 372,
+    "Malaysia": 211,
+    "Pakistan": 240,
+    "Philippines": 188,
+    "Qatar": 28,
+    "Saudi Arabia": 107,
+    "Singapore": 167,
+    "Sri Lanka": 227,
+    "Thailand": 323,
+    "United Arab Emirates": 109,
+    "United States": 484,
+    "Vietnam": 250
+  }
+}

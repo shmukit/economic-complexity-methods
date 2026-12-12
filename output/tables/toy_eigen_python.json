@@ -1,0 +1,55 @@
+{
+  "engine": "numpy",
+  "note": "Second eigenvector, sign flipped toward diversity. Compare with R fitness.",
+  "eci": {
+    "Alpha": -0.4891146224020382,
+    "Beta": -1.0651714906948873,
+    "Gamma": 1.693766714091137,
+    "Delta": 0.5416529775054427,
+    "Epsilon": -0.6811335784996543
+  },
+  "pci": {
+    "rice": -0.8134352908107737,
+    "garments": -0.4380378889471274,
+    "electronics": 0.8885147711835033,
+    "oil": -1.1013142190124439,
+    "machines": 1.4642726275868416
+  },
+  "matrix_m": {
+    "Alpha": {
+      "rice": 1.0,
+      "garments": 1.0,
+      "electronics": 0.0,
+      "oil": 0.0,
+      "machines": 0.0
+    },
+    "Beta": {
+      "rice": 0.0,
+      "garments": 0.0,
+      "electronics": 0.0,
+      "oil": 1.0,
+      "machines": 0.0
+    },
+    "Gamma": {
+      "rice": 0.0,
+      "garments": 0.0,
+      "electronics": 1.0,
+      "oil": 0.0,
+      "machines": 1.0
+    },
+    "Delta": {
+      "rice": 0.0,
+      "garments": 1.0,
+      "electronics": 1.0,
+      "oil": 0.0,
+      "machines": 0.0
+    },
+    "Epsilon": {
+      "rice": 1.0,
+      "garments": 1.0,
+      "electronics": 0.0,
+      "oil": 1.0,
+      "machines": 0.0
+    }
+  }
+}
