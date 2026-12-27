@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Hidalgo 2007 proximity and density on the toy; nearest absent products for Bangladesh in the demo.
+# Hidalgo 2007 proximity and density on the practice table; nearest absent products for Bangladesh in the demo.
 
 .libPaths(c(Sys.getenv("R_LIBS_USER"), .libPaths()))
 library(economiccomplexity)
@@ -25,20 +25,20 @@ density_mat <- function(M, phi) {
   d
 }
 
-toy <- read.csv(file.path(root, "data/raw/toy_exports.csv"), stringsAsFactors = FALSE)
-bi <- balassa_index(toy, discrete = TRUE)
+practice <- read.csv(file.path(root, "data/raw/practice_exports.csv"), stringsAsFactors = FALSE)
+bi <- balassa_index(practice, discrete = TRUE)
 pr <- proximity(bi)
 M <- as.matrix(bi)
 phi <- as.matrix(pr$proximity_product)
 dens <- density_mat(M, phi)
-toy_out <- list(
+practice_out <- list(
   proximity_machines_electronics = unname(phi["machines", "electronics"]),
   proximity_machines_garments = unname(phi["machines", "garments"]),
   density_alpha_machines = unname(dens["Alpha", "machines"]),
   density_gamma_electronics = unname(dens["Gamma", "electronics"])
 )
-write_json(toy_out, file.path(tables, "toy_proximity_r.json"), auto_unbox = TRUE, pretty = TRUE, digits = 8)
-cat("toy proximity machines-electronics", toy_out$proximity_machines_electronics, "\n")
+write_json(practice_out, file.path(tables, "practice_proximity_r.json"), auto_unbox = TRUE, pretty = TRUE, digits = 8)
+cat("practice-table proximity machines-electronics", practice_out$proximity_machines_electronics, "\n")
 
 demo <- read.csv(file.path(root, "data/raw/demo_exports_hs4_2024.csv"), stringsAsFactors = FALSE)
 names(demo)[names(demo) == "hs4"] <- "product"

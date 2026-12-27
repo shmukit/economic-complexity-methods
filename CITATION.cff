@@ -1,16 +1,17 @@
 cff-version: 1.2.0
 title: economic-complexity-methods
-message: If you use this teaching replication, please cite it as below.
+message: If you use this repository, please cite it as below.
 type: software
 authors:
   - family-names: Mukit
     given-names: Shazzad Hossain
     email: mukitshazzadhossain@gmail.com
 license: MIT
-version: 0.1.0
-date-released: "2026-12-12"
+version: 0.2.0
+date-released: "2026-12-27"
 url: https://github.com/shmukit/economic-complexity-methods
 abstract: >
-  Teaching replication of revealed comparative advantage, fitness-complexity,
-  and product-space proximity on a five-country toy matrix and an 18-country
-  2024 HS4 export extract. Not Harvard Atlas ECI.
+  Quantitative economic-complexity methods and country-sector cases.
+  Teaching replication of revealed comparative advantage, fitness, and
+  product-space proximity, plus applied extracts and memos. Not Harvard
+  Atlas ECI.

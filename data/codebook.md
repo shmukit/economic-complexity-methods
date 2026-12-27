@@ -1,6 +1,6 @@
 # Codebook
 
-## `data/raw/toy_exports.csv`
+## `data/raw/practice_exports.csv`
 
 Invented. Not a real trade file.
 
@@ -24,6 +24,14 @@ Teaching extract. 18 countries, year 2024, HS 4-digit goods exports.
 | value | Export value, US dollars |
 
 Not world trade. Not Atlas ECI. Do not mix with HS6 rows of the same flow.
+
+## `data/processed_extracts/` (Case 01)
+
+Anonymized live pull, 27 December 2026. Counts, values, and ratios only. No organization names.
+
+RCA for the case uses the 18 dense reporters as the sample world, on HS6 rows summed to HS4. That denominator is separate from this teaching HS4 file. Do not mix the two in one Balassa ratio.
+
+Optional world totals live in `data/external_benchmarks/`. If that file is absent, Case 01 stays on sample RCA.
 
 ## Derived
 

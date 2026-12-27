@@ -1,0 +1,13 @@
+value_chain_id,node_label,node_kind,org_edges,distinct_orgs,fill_status
+bd-rmg-apparel,Garment assembly (CMT),rollup,2661,2661,mapped
+bd-rmg-apparel,Pre-consumer waste segregation,transformation,223,223,mapped
+bd-rmg-apparel,Brand / retail margin (offshore),value_capture,0,0,unfilled
+bd-rmg-apparel,Circular recovery at scale,transformation,0,0,unfilled
+bd-rmg-apparel,Design and product development,transformation,0,0,unfilled
+bd-rmg-apparel,Export dispatch and compliance,logistics,0,0,unfilled
+bd-rmg-apparel,Fabric formation (weave/knit),rollup,0,0,unfilled
+bd-rmg-apparel,Fibre sourcing and grading,transformation,0,0,unfilled
+bd-rmg-apparel,Technical / functional textiles,rollup,0,0,unfilled
+bd-rmg-apparel,Waste recovery to secondary fibre,transformation,0,0,unfilled
+bd-rmg-apparel,Wet processing (dye/print/finish),rollup,0,0,unfilled
+bd-rmg-apparel,Yarn spinning,transformation,0,0,unfilled

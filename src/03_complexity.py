@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Numpy second-eigenvector ECI/PCI on the toy. Sign flipped toward diversity."""
+"""Numpy second-eigenvector ECI/PCI on the practice table. Sign flipped toward diversity."""
 
 from __future__ import annotations
 
@@ -45,7 +45,7 @@ def eci_pci(m: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     X = np.zeros((5, 5))
-    with (ROOT / "data" / "raw" / "toy_exports.csv").open(newline="", encoding="utf-8") as f:
+    with (ROOT / "data" / "raw" / "practice_exports.csv").open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             X[COUNTRIES.index(r["country"]), PRODUCTS.index(r["product"])] = float(r["value"])
     m = (rca_matrix(X) >= 1).astype(float)
@@ -57,7 +57,7 @@ def main() -> None:
         "pci": dict(zip(PRODUCTS, pci.tolist())),
         "matrix_m": {c: dict(zip(PRODUCTS, row.tolist())) for c, row in zip(COUNTRIES, m)},
     }
-    dest = OUT / "toy_eigen_python.json"
+    dest = OUT / "practice_eigen_python.json"
     dest.write_text(json.dumps(out, indent=2), encoding="utf-8")
     print("wrote", dest)
     print("ECI", {k: round(v, 4) for k, v in out["eci"].items()})

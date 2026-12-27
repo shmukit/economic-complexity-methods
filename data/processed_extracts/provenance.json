@@ -1,0 +1,36 @@
+{
+  "pulled_on": "2026-12-27",
+  "graph": "harmonized national production, trade, and firm-capability graph",
+  "tables": [
+    "market_facts",
+    "value_chains",
+    "value_chain_nodes",
+    "value_chain_node_org_map",
+    "value_chain_hs_node_map",
+    "organization_hs_code_map",
+    "sector_hscode_links",
+    "taxonomy_crosswalk_links"
+  ],
+  "dense_reporters_n": 18,
+  "hs6_export_countries_any_product": 219,
+  "garment_hs6_countries_for_case_headings": 18,
+  "rmg_sector_hs6_links": 210,
+  "rmg_hs_node_links": 21,
+  "rmg_mapped_firms": 2883,
+  "rmg_mapped_edges": 2884,
+  "firms_on_two_or_more_case_hs4": 1589,
+  "missing_in_schema": [
+    "HS-line tariff rates",
+    "bilateral partner HS flows",
+    "node-level price markups",
+    "firm-level balance sheets"
+  ],
+  "notes": [
+    "OEC HS6 uses dimensions.wco_hs6_code.",
+    "HS2 rollup rows have hs4_code and hs6_code null.",
+    "Occupancy empty nodes are unfilled tags, not a factory census.",
+    "May 2026 customs is one month. Bond vs commercial is a regime label, not a duty rate.",
+    "SMI 2019 is stale. Do not add GVA to export dollars.",
+    "Atlas PCI is external. RCA here is 18-country sample RCA."
+  ]
+}

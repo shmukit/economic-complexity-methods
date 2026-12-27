@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Fitness and eigenvalue complexity on toy and demo.
+# Fitness and eigenvalue complexity on the practice table and demo.
 
 .libPaths(c(Sys.getenv("R_LIBS_USER"), .libPaths()))
 library(economiccomplexity)
@@ -11,20 +11,20 @@ root <- normalizePath(file.path(dirname(file_arg), ".."))
 tables <- file.path(root, "output/tables")
 dir.create(tables, recursive = TRUE, showWarnings = FALSE)
 
-toy <- read.csv(file.path(root, "data/raw/toy_exports.csv"), stringsAsFactors = FALSE)
-bi_toy <- balassa_index(toy, discrete = TRUE)
-fit_toy <- complexity_measures(bi_toy, method = "fitness")
-eig_toy <- complexity_measures(bi_toy, method = "eigenvalues")
-toy_out <- list(
-  note = "Fitness matches the economic story on this toy. Eigenvalues can flip sign.",
-  fitness_country = as.list(fit_toy$complexity_index_country),
-  fitness_product = as.list(fit_toy$complexity_index_product),
-  eci_eigenvalues = as.list(eig_toy$complexity_index_country),
-  pci_eigenvalues = as.list(eig_toy$complexity_index_product)
+practice <- read.csv(file.path(root, "data/raw/practice_exports.csv"), stringsAsFactors = FALSE)
+bi_practice <- balassa_index(practice, discrete = TRUE)
+fit_practice <- complexity_measures(bi_practice, method = "fitness")
+eig_practice <- complexity_measures(bi_practice, method = "eigenvalues")
+practice_out <- list(
+  note = "Fitness matches the economic story on this practice table. Eigenvalues can flip sign.",
+  fitness_country = as.list(fit_practice$complexity_index_country),
+  fitness_product = as.list(fit_practice$complexity_index_product),
+  eci_eigenvalues = as.list(eig_practice$complexity_index_country),
+  pci_eigenvalues = as.list(eig_practice$complexity_index_product)
 )
-write_json(toy_out, file.path(tables, "toy_complexity_r.json"), auto_unbox = TRUE, pretty = TRUE, digits = 8)
-cat("toy fitness\n")
-print(fit_toy$complexity_index_country)
+write_json(practice_out, file.path(tables, "practice_complexity_r.json"), auto_unbox = TRUE, pretty = TRUE, digits = 8)
+cat("practice-table fitness\n")
+print(fit_practice$complexity_index_country)
 
 demo <- read.csv(file.path(root, "data/raw/demo_exports_hs4_2024.csv"), stringsAsFactors = FALSE)
 names(demo)[names(demo) == "hs4"] <- "product"

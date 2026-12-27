@@ -13,7 +13,7 @@ Can a small country-product export table recover revealed comparative advantage,
 
 # Data
 
-Two files. `data/raw/toy_exports.csv` is invented (five countries, five products). `data/raw/demo_exports_hs4_2024.csv` is a frozen 18-country, 2024, HS4 extract from Moncho (`export_trade_value_usd`, 20,904 rows). The demo is a convenience sample. It is not world trade. Germany and Korea are mostly absent. Values are already US dollars.
+Two files. `data/raw/practice_exports.csv` is invented (five countries, five products). `data/raw/demo_exports_hs4_2024.csv` is a frozen 18-country, 2024, HS4 extract from Moncho (`export_trade_value_usd`, 20,904 rows). The demo is a convenience sample. It is not world trade. Germany and Korea are mostly absent. Values are already US dollars.
 
 RCA is present when Balassa's ratio is at least 1. The live Atlas from 2026 also uses a smooth 0-to-1 transform. This note keeps the cutoff so zeros stay visible.
 
@@ -21,7 +21,7 @@ RCA is present when Balassa's ratio is at least 1. The live Atlas from 2026 also
 
 Diversity counts products. It treats ten garments as equal to ten machines. Fitness down-weights products that low-fitness countries also make (Tacchella et al. 2012). Hidalgo and Hausmann (2009) take the second eigenvector of a normalized country-product operator (ECI/PCI). The Atlas orients the sign so rare, connected capabilities sit high. On a small or truncated sample that sign, and even the rank, can point at the wrong pole. So this repo computes both and withholds the eigenvalue rank when it contradicts the economic story.
 
-# Toy
+# Practice table
 
 R (`economiccomplexity`) and Python (numpy) agree on the M matrix. Fitness puts Gamma (machines and electronics) high and Beta (oil only) low. Eigenvalues on the 5-by-5 can flip. That disagreement is the finding. Alpha's density on machines is 0: there is no nearby path from rice and garments into machines on this graph (Hidalgo et al., Science 2007).
 
@@ -35,4 +35,4 @@ Entry-on-density with country and product fixed effects is the right *syntax* fo
 
 # How to rerun
 
-See `README.md`. Expected assertion: toy M matrices match across R and Python.
+See `README.md`. Expected assertion: practice-table M matrices match across R and Python.

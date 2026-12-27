@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Balassa RCA and M matrix at cutoff 1 for the toy (and demo diversity)."""
+"""Balassa RCA and M matrix at cutoff 1 for the practice table (and demo diversity)."""
 
 from __future__ import annotations
 
@@ -28,7 +28,7 @@ def rca_matrix(x: np.ndarray) -> np.ndarray:
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     X = np.zeros((5, 5))
-    with (ROOT / "data" / "raw" / "toy_exports.csv").open(newline="", encoding="utf-8") as f:
+    with (ROOT / "data" / "raw" / "practice_exports.csv").open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             i = COUNTRIES.index(r["country"])
             j = PRODUCTS.index(r["product"])
@@ -42,7 +42,7 @@ def main() -> None:
         "diversity": dict(zip(COUNTRIES, m.sum(axis=1).tolist())),
         "ubiquity": dict(zip(PRODUCTS, m.sum(axis=0).tolist())),
     }
-    dest = OUT / "toy_rca_python.json"
+    dest = OUT / "practice_rca_python.json"
     dest.write_text(json.dumps(out, indent=2), encoding="utf-8")
     print("wrote", dest)
     print("M\n", m)

@@ -14,7 +14,7 @@ python3 src/01_ingest.py
 python3 src/02_rca.py
 python3 src/03_complexity.py
 Rscript src/02_rca.R
-python3 src/assert_toy_m.py
+python3 src/assert_practice_m.py
 Rscript src/03_complexity.R
 Rscript src/04_proximity_density.R
 Rscript src/05_robustness.R
